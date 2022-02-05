@@ -1,0 +1,1 @@
+This repo contains all of the templates, front-end resources, and a MySQL database backup for “Verse Craft demo site".
